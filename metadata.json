@@ -1,0 +1,8 @@
+{
+  "name": "2Remix Remix Remix wbs Sonora Montana",
+  "description": "Mapa interactivo jerárquico y diccionario de la EDT para el proyecto Sonora Montana Etapa 1 con definiciones caracteristiccas y todo su diccionario para cada actividad subactividad y operaciones definiendo los procesos de los sistemas constructivos.......y sincronización en Google Sheets y Google Drive.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

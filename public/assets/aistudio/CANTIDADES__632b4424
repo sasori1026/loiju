@@ -1,0 +1,23 @@
+SISTEMA,ELEMENTO,CONCRETO_M3,ACERO_KG,TENOR_CONCRETO_M3_M2,TENOR_ACERO_KG_M2,TENOR_ESPECIFICO_KG_M3,OBSERVACIONES,,,,,,
+Subestructura,Cimentación Profunda: 40 Pilas (22m prof. 39 c/ campana 1 cilindro),"765,21","44524,32","0,0601","3,495393563","58,18575711","f'c = 28 MPa, canastas #5, #6 y estribos helicoidales #3",,,,,,
+Subestructura,Cimentación Superficial: Vigas de Cimentación (VF-J a VF-33),"589,929","70068,54","0,0463","5,500749264","118,7745375",Vagas de amarre principal y foso vaciado monolítico,,,,,,
+Subestructura,TALONES ANCLAJES,"4,8","2726,05","0,0004","0,2140092636","567,9270833",,,,,,,
+Superestructura,Elementos Verticales: Muros y Pantallas (M1 a M15 - 19 Niveles),"635,16915","123186,09","0,0499","9,670756296","193,9421864","64 muros/nivel, f'c de 42 MPa a 28 MPa",,,,,,
+Superestructura,Elementos Horizontales: Losas de Entrepiso y Cubierta (20 Niveles),"1287,74","43401,39","0,1011","3,4072374","33,70353488","Losas e=0.10m a 0.20m, mallas D-106/D-84 y bastones",,,,,,
+Superestructura,Circulación Vertical: Escaleras ESC-1 (20 Tramos),"35,4","2970,20","0,0028","0,2331760559","83,90385876",2 ramas por tramo con 14 contrahuellas,,,,,,
+TOTALES PROYECTO,ESTRUCTURA INTEGRAL MONTAÑA (12738 m2 brutos),"3318,24815","286876,60","0,2605","22,52132184","86,45423267",Valores finales consolidados,,,,,,
+,,,,,,,,,,,,,
+12738,,,"44524,32",,,,,,,,,,
+,,,,,,,,,,,,,
+,,,,,,,,,,,,,
+,ELEMENTO CONSTRUCTIVO,FRENTE / EJE DE CONTROL EN CAMPO,CONCRETO_NETO (m3),CONCRETO_SOLICITADO (+5% m3),ACERO_NETO (kg),ACERO_SOLICITADO (+5% kg),PANELES MALLA (D106/84),CEMENTO_SACOS (50kg),GRAVA_TRITURADA (Ton),ARENA_LAVADA (Ton),AGUA_POTABLE (Litros),ADITIVO_SUPERPLAS (L),OBSERVACIONES LOGÍSTICAS DE OBRA
+,Infraestructura,Pilas Profundas: 10 Ejes (4 Pilas c/u),"765,21","803,47","44524,32","46750,54",—,6428,"763,3","642,78",136590,3616,Banco de obra inicia figurado de canastas 14 días antes.
+ELEMENTO STRUCTURAL          CONCRETO (m��)    ACERO_KG      TENOR_ESPECIFICO (kg/m��),Infraestructura,Vigas Cimentación: Amarre Superficial,"589,93","619,42","70068,54","73571,97",124,4955,"588,45","495,54",105301,2787,Excavación superficial limpia y armada 48h antes.
+"Cimentaci��n Profunda            765.21         44,524.32         58.18",Superestructura,Piso Típico: Frente 1 (Ejes 1-9),"50,81","53,35","5422,56","5693,69",55,427,"50,68","42,15",9070,240,Liberación de formaleta de muros a las 24h.
+"Vigas de Cimentaci��n            589.93         53,595.00         90.84",Superestructura,Piso Típico: Frente 2 (Ejes 10-17),"40,4","42,42","4311,14","4526,7",55,339,"40,3","33,51",7211,191,Instalaciones embebidas liberadas previa fundición.
+"Talones y Anclajes                4.80          2,726.05        567.92",Superestructura,Piso Típico: Frente 3 (Ejes 18-25),"43,66","45,84","4660,1","4893,11",55,367,"43,55","36,21",7793,206,Chequeo vertical de plomos y alineación de moldes.
+"Pantallas (Muros Ya Corregidos) 635.16        293,124.00        461.49  <-- (Sincronizado)",Superestructura,Piso Típico: Frente 4 (Ejes 26-34),"50,77","53,31","5338,45","5605,37",55,426,"50,64","42,11",9063,240,Aplicación de desmoldante previo a armado de mallas.
+"Losas de Entrepirso           1,275.30         43,401.39         34.03",TOTALES GENERALES,Estructura Integral Unificada (Torre Montaña),"1540,78","1617,81","174325,11","183041,37",344,12942,"1479,86","1270,74",273448,7238,Garantiza stock mínimo para vaciado diario continuo.
+"Escaleras (20 Tramos)            35.40          2,970.20         83.90",,,,,,,,,,,,,
+--------------------------------------------------------------------------------------,,,,,,,,,,,,,
+"TOTALES PROYECTO MONTA��A      3,305.80        440,340.96        133.20  <-- (Automatizado)",,,,,,,,,,,,,

@@ -1,0 +1,11 @@
+SISTEMA,ELEMENTO,CONCRETO_M3,ACERO_KG,TENOR_CONCRETO_M3_M2,TENOR_ACERO_KG_M2,TENOR_ESPECIFICO_KG_M3
+Subestructura,Cimentación Profunda: 40 Pilas (22m prof. 39 c/ campana 1 cilindro),"706,000","44524,323","0,058","3,633","63,066"
+Subestructura,Cimentación Superficial: Vigas de Cimentación (VF-J a VF-33),"562,010","69539,241","0,046","5,674","123,733"
+Subestructura,"TALONES, ANCLAJES,anillo","47,120","11402,000","0,004","0,930","241,978"
+Superestructura,Elementos Verticales: Muros y Pantallas (M1 a M15 - 19 Niveles),"2271,991","123186,094","0,185","10,052","54,219"
+Superestructura,Elementos Horizontales: Vigas de Piso (66 Detalles Torre 1),"33,946","1070,278","0,003","0,087","31,528"
+Superestructura,Elementos Horizontales: Losas de Entrepiso y Cubierta (20 Niveles),"1309,140","65328,643","0,107","5,331","49,902"
+Superestructura,Circulación Vertical: Escaleras ESC-1 (20 Tramos),"43,750","2982,340","0,004","0,243","68,168"
+TOTALES PROYECTO,ESTRUCTURA INTEGRAL MONTAÑA (12738 m2 brutos),"4973,9578","318032,9183","0,4059","25,9513","63,9396"
+,,,,,,
+12255,,,,,,
